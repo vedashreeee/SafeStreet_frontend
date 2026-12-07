@@ -158,11 +158,6 @@ export default function ReportPage({ lang, onSuccess }) {
                 <h2 className={`step-title${lang === 'te' ? ' telugu' : ''}`}>
                   {lang === 'te' ? 'నివేదన సమీక్ష' : 'Review & Submit'}
                 </h2>
-                <p className="step-subtitle">
-                  {lang === 'te'
-                    ? 'SMS నోటిఫికేషన్ కోసం మీ ఫోన్ నంబర్ ఇవ్వండి'
-                    : 'Add your phone to get an SMS when the road is fixed'}
-                </p>
               </div>
             </div>
 
@@ -231,8 +226,8 @@ export default function ReportPage({ lang, onSuccess }) {
             <div className="phone-field">
               <label className="form-label" htmlFor="phone-input">
                 {lang === 'te'
-                  ? 'మీ ఫోన్ నంబర్ (SMS కోసం — ఐచ్ఛికం)'
-                  : 'Your Phone Number (for SMS — optional)'}
+                  ? 'మీ ఫోన్ నంబర్ (ఐచ్ఛికం)'
+                  : 'Your Phone Number (optional)'}
               </label>
               <div className="phone-input-wrap">
                 <span className="phone-prefix">+91</span>
@@ -247,11 +242,6 @@ export default function ReportPage({ lang, onSuccess }) {
                   maxLength={10}
                 />
               </div>
-              <p className="phone-help">
-                {lang === 'te'
-                  ? 'రోడ్డు రిపేర్ అయినప్పుడు మీకు SMS వస్తుంది'
-                  : 'You will get an SMS when the road is repaired'}
-              </p>
             </div>
 
             {/* Privacy note */}
